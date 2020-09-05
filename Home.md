@@ -13,13 +13,6 @@ This is a guestbook application which can be used to accept and store messages i
 * Bootstrap, Thymeleaf
 * Maven
 
-## Prerequisites to build application
-* Java Development Kit
-* Maven
-
-## Command to build application
-`mvn package`
-
 ## Prerequisites to run application
 * Java Runtime Environment
 * MySQL Database
