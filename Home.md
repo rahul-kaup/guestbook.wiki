@@ -20,13 +20,11 @@ This is a guestbook application which can be used to accept and store messages i
 ## Command to build application
 `mvn package`
 
-## Prerequisites to run this application
+## Prerequisites to run application
 * Java Runtime Environment
 * MySQL Database
 * Maven
 
-## Command to build application
+## Command to run application
 `mvn spring-boot:run`
-
-
 
