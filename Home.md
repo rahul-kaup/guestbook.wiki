@@ -18,6 +18,23 @@ This is a guestbook application which can be used to accept and store messages i
 * MySQL Database
 * Maven
 
+## Command to test application and generate code coverage reports
+`mvn clean test jacoco:report`
+Test report: target\site\surefire-report.html
+Code coverage report: target\site\jacoco\index.html
+
+
 ## Command to run application
 `mvn spring-boot:run`
 
+## Default Application URL
+`http://localhost:8080/guestbook`
+
+## Default credentials
+Admin Role: admin@guesbook.com/pass
+User  Role: user@guesbook.com/pass
+
+| Username            | Password | Role  |
+| :---:               | :---:    | :---: |
+| admin@guestbook.com | pass     | Admin |
+| user@guestbook.com  | pass     | User  |
