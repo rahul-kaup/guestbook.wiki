@@ -34,8 +34,6 @@ Code coverage report: target\site\jacoco\index.html
 `http://localhost:8080/guestbook`
 
 ## Default credentials
-Admin Role: admin@guesbook.com/pass
-User  Role: user@guesbook.com/pass
 
 | Username            | Password | Role  |
 | :---:               | :---:    | :---: |
